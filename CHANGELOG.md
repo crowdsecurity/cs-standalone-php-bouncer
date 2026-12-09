@@ -11,6 +11,16 @@ protected methods, properties and constants belonging to the `src` folder and of
 
 ---
 
+## [1.7.0](https://github.com/crowdsecurity/cs-standalone-php-bouncer/releases/tag/v1.7.0) - 2026-12-09
+
+[_Compare with previous release_](https://github.com/crowdsecurity/cs-standalone-php-bouncer/compare/v1.6.0...v1.7.0)
+
+### Changed
+
+- Allow Symfony 8 packages by requiring `crowdsec/bouncer` `^4.4.0`, `crowdsec/remediation-engine` `^4.4.0` and `crowdsec/common` `^3.1.0`
+
+---
+
 ## [1.6.0](https://github.com/crowdsecurity/cs-standalone-php-bouncer/releases/tag/v1.6.0) - 2026-02-16
 
 [_Compare with previous release_](https://github.com/crowdsecurity/cs-standalone-php-bouncer/compare/v1.5.0...v1.6.0)
