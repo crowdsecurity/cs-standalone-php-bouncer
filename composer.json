@@ -41,9 +41,9 @@
     ],
     "require": {
         "php": ">=7.2.5",
-        "crowdsec/bouncer": "^4.3.1",
-        "crowdsec/remediation-engine": "^4.3.2",
-        "crowdsec/common": "^3.0.1",
+        "crowdsec/bouncer": "^4.4.0",
+        "crowdsec/remediation-engine": "^4.4.0",
+        "crowdsec/common": "^3.1.0",
         "mlocati/ip-lib": "^1.18"
     },
     "require-dev": {
